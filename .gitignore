@@ -1,0 +1,6 @@
+# Ignorar dados e artefatos locais
+data/
+backups/
+*.log
+.env
+node_modules/
